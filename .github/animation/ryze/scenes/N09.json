@@ -1,0 +1,58 @@
+{
+  "id": "N09",
+  "title": "Ad billing reconciliation",
+  "prompt": "Does the ad invoice match billed spend?",
+  "left_title": "Manual spreadsheet review",
+  "right_title": "Ryze AI + local workflow",
+  "left_steps": [
+    "Retrieve served.csv",
+    "Retrieve billed.csv",
+    "Retrieve invoice.csv"
+  ],
+  "right_steps": [
+    "Select the same three billing CSVs",
+    "Run reconcile.py for the traced totals"
+  ],
+  "left_note": "Both routes use the same invoice and rows.",
+  "right_note": "Synthetic files; no billing-account access.",
+  "right_kind": "related",
+  "result_title": "Invoice SYN-001",
+  "result_caption": "Local example · synthetic data",
+  "rows": [
+    [
+      "Billed total",
+      "$165.00"
+    ],
+    [
+      "Invoice total",
+      "$165.00"
+    ],
+    [
+      "Difference",
+      "$0.00"
+    ]
+  ],
+  "evidence": "README.md#quick-start; reconcile.py; examples/invoice.csv",
+  "icon": "logo-sq.png",
+  "left_action": "files",
+  "files": [
+    "served.csv",
+    "billed.csv",
+    "invoice.csv"
+  ],
+  "left_origin": "Files shown: 2 of 3",
+  "left_target": "Reconciliation sheet",
+  "left_button": "Compare totals",
+  "right_actor": "Ryze AI",
+  "right_state": "Connected in sample",
+  "right_button": "Reconcile bill",
+  "right_progress": "Use current spend alongside local invoice reconciliation",
+  "right_done": "Use current spend alongside local invoice reconciliation",
+  "left_transfer_mode": "local",
+  "right_platform": "Google Ads",
+  "right_workflow": "related",
+  "right_prompt": "Read campaign spend within the billing period",
+  "right_connect_button": "Connect source",
+  "right_result_title": "Local result: Invoice SYN-001",
+  "right_result_context": "Local tool output"
+}

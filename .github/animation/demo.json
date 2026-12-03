@@ -1,0 +1,23 @@
+{
+  "title": "Reconcile a sample ad invoice",
+  "mode": "Local CSV / synthetic billed amounts and invoice",
+  "command": "python reconcile.py examples/served.csv examples/billed.csv examples/invoice.csv",
+  "result": [
+    [
+      "text",
+      "2 campaigns / 1 document"
+    ],
+    [
+      "text",
+      "Billed 165.00 / invoice 165.00"
+    ],
+    [
+      "green",
+      "Difference 0.00"
+    ]
+  ],
+  "exit_code": 0,
+  "footer": "Selected fields from the actual output of the synthetic fixture.",
+  "alt": "The invoice balances at 165.00 across two campaigns and one document.",
+  "capture_source_commit": "45a2cc3235d858fa2174b84c8ca539984a7e7ddc"
+}

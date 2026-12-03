@@ -1,0 +1,50 @@
+{
+  "id": "N09",
+  "title": "Ad billing reconciliation",
+  "prompt": "Does the ad invoice match billed spend?",
+  "left_title": "Manual spreadsheet review",
+  "right_title": "Local reconciliation CLI",
+  "left_steps": [
+    "Open served, billed and invoice exports",
+    "Add signed adjustments by campaign",
+    "Compare summed billed spend with invoice"
+  ],
+  "right_steps": [
+    "Select the same three billing CSVs",
+    "Run reconcile.py for the traced totals"
+  ],
+  "left_note": "Both routes use the same invoice and rows.",
+  "right_note": "Synthetic files; no billing-account access.",
+  "right_kind": "verified_local",
+  "result_title": "Invoice SYN-001",
+  "result_caption": "Local example · synthetic data",
+  "rows": [
+    [
+      "Billed total",
+      "$165.00"
+    ],
+    [
+      "Invoice total",
+      "$165.00"
+    ],
+    [
+      "Difference",
+      "$0.00"
+    ]
+  ],
+  "evidence": "README.md#quick-start; reconcile.py; examples/invoice.csv",
+  "icon": "logo-sq.png",
+  "left_action": "files",
+  "files": [
+    "billed.csv",
+    "invoice.csv"
+  ],
+  "left_origin": "Files shown: 2 of 3",
+  "left_target": "Reconciliation sheet",
+  "left_button": "Compare totals",
+  "right_actor": "Billing reconciliation CLI",
+  "right_state": "Served, billed and invoice selected",
+  "right_button": "Reconcile bill",
+  "right_progress": "Tracing spend and adjustments",
+  "right_done": "Invoice and bill match"
+}

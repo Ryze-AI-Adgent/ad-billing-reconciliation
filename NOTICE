@@ -1,0 +1,4 @@
+Ryze Ads Billing Reconciliation
+Copyright (c) 2026 guyfinland60-cpu
+
+Original Python reconciliation tool and invented billing data. Terminology was checked against https://support.google.com/google-ads/answer/1704443 and https://support.google.com/google-ads/answer/15934202. CSV headers and the one-invoice contract are this package's own.
